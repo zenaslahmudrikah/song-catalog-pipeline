@@ -1,6 +1,6 @@
 # Song Catalog Data Pipeline
 
-Technical test — Data Engineer. Automates retrieval, cleaning, and storage of
+Automates retrieval, cleaning, and storage of
 song and video metadata from Spotify and YouTube, matched against an internal
 song catalog, so analysts can answer:
 
