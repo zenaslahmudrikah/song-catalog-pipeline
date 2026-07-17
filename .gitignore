@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/landing/
+data/quarantine/
+*.log
+.DS_Store
+.venv/
